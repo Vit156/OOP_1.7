@@ -1,0 +1,5 @@
+﻿  Labubu_1.7.cpp
+  Source.cpp
+C:\Users\Laptop\Desktop\VS++Lab1\Labubu_1.7\Source.cpp(105,47): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  Generating Code...
+  Labubu_1.7.vcxproj -> C:\Users\Laptop\Desktop\VS++Lab1\Labubu_1.7\x64\Debug\Labubu_1.7.exe
